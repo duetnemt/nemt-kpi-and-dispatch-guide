@@ -1,0 +1,6 @@
+site_name: Duet NEMT Guides
+site_url: https://duetinc.com
+site_description: NEMT guides by Duet NEMT - NEMT software for scheduling, dispatch, driver app and billing
+repo_url: https://github.com/duetnemt/nemt-kpi-and-dispatch-guide
+nav:
+  - Home: index.md
